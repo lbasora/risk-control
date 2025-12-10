@@ -2,24 +2,26 @@
 name = "mlrisko"
 version = "0.1.0"
 description = "A toolkit to calibrate predictive algorithms to achieve risk control."
-keywords = ["risk-control", "machine-learning", "ai", "statistics", "multiple-testing"]
+keywords = [
+    "risk-control",
+    "machine-learning",
+    "ai",
+    "statistics",
+    "multiple-testing",
+]
 readme = "README.md"
 license = "BSD-3-Clause"
 license-files = ["LICEN[CS]E*"]
 authors = [
-    {name = "Thibault Cordier", email = "thibault.cordier.pro@gmail.com"},
+    { name = "Thibault Cordier", email = "thibault.cordier.pro@gmail.com" },
 ]
 maintainers = [
-    {name = "Thibault Cordier", email = "thibault.cordier.pro@gmail.com"},
+    { name = "Thibault Cordier", email = "thibault.cordier.pro@gmail.com" },
 ]
-requires-python = ">=3.13"
-dependencies = [
-    "matplotlib>=3.10.3",
-    "numpy>=2.3.0",
-    "scikit-learn>=1.7.0",
-]
+requires-python = ">=3.11"
+dependencies = ["matplotlib>=3.10.3", "numpy>=2.3.0", "scikit-learn>=1.7.0"]
 classifiers = [
-    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.11",
     "Operating System :: OS Independent",
     "Development Status :: 2 - Pre-Alpha",
     "Intended Audience :: Science/Research",
@@ -67,7 +69,7 @@ package = false
 module-root = ""
 
 [tool.mypy]
-python_version = "3.13"
+python_version = "3.11"
 ignore_missing_imports = true
 scripts_are_modules = true
 disallow_untyped_defs = true
@@ -81,7 +83,7 @@ pythonpath = "mlrisko"
 [tool.ruff]
 line-length = 88
 indent-width = 4
-target-version = "py313"
+target-version = "py311"
 show-fixes = true
 
 [tool.ruff.lint]
